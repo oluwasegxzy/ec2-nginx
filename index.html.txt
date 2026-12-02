@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>DevOps</title>
+
+<body>
+<p>Segun Idowu de greatest</p><br>
+<h1>Hello GitHub Actions</h1>
+</body>
+</html>
